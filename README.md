@@ -207,9 +207,3 @@ Players learn:
 ## Disclaimer
 
 This project is for educational use in a controlled lab. Do not test these techniques against systems you do not own or have explicit permission to assess.
-
-## Author
-
-**Mohid Umer**
-
-Cybersecurity Enthusiast | Developer
